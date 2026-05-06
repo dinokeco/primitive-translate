@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Embedding data (optional, but keep if user wants to track)
+# en.txt
+# es.txt
